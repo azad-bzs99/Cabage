@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+}
+@theme {
+  --font-inter: "Inter", sans-serif;
+}
